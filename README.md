@@ -1,5 +1,7 @@
 # ICM-42688-P IMU Streaming on Arty A7-100T (Verilog)
 
+[![CI](https://github.com/galaxythereal/arty_a7_icm42688-p/actions/workflows/ci.yml/badge.svg)](https://github.com/galaxythereal/arty_a7_icm42688-p/actions/workflows/ci.yml)
+
 A complete FPGA-based IMU streaming pipeline for the Arty A7-100T: SPI sensor interface, continuous burst polling, and UART packet streaming at ~1 kHz. This repo includes a full open-source toolchain flow, unit/integration testbenches, and a Python host decoder.
 
 **Status:** 123/123 RTL tests + 19/19 estimator tests passing ✅
